@@ -1,4 +1,4 @@
 target/
 .env
-auth_spatial/.env
-spatial/.env
+/auth_spatial/
+/spatial/
