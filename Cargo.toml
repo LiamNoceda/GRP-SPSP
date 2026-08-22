@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "auth_spatial",
+    "spatial"
+]
+resolver = "2"

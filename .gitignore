@@ -1,0 +1,4 @@
+target/
+.env
+auth_spatial/.env
+spatial/.env
