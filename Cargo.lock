@@ -70,13 +70,10 @@ version = "0.1.0"
 dependencies = [
  "argon2",
  "axum 0.7.9",
- "base64",
  "chrono",
  "dotenvy",
  "jsonwebtoken",
- "rand 0.8.7",
  "serde",
- "sha2 0.10.9",
  "sqlx 0.8.6",
  "tokio",
  "tower-http",
